@@ -1,6 +1,8 @@
 from pathlib import Path
 from participant_kpg import file_ops
 
+import utils.transport
+import utils.session
 csv_path = Path("workspace/contact.csv")
 
 def get_valid_input(prompt, validator, error_msg):
